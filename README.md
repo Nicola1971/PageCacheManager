@@ -1,5 +1,5 @@
 # PageCacheManager
- Customize Evolution CMS cache deletion and manage cache files efficiently across documents.
+ Customize Evolution CMS 1.4.x cache deletion and manage cache files efficiently across documents.
 
 ## Warning:
 This version currently only works with EVO 1.4x. 
