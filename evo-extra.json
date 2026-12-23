@@ -2,7 +2,7 @@
   "name": "PageCacheManager",
   "type": "plugin",
   "name_in_evo": "PageCacheManager",
-  "category": "Utilities",
+  "category": "Cache",
   "description": "Customize EVO cache deletion and manage cache files efficiently across documents.",
   "author": "Nicola1971",
   "image": "assets/plugins/PageCacheManager/thumb.webp"
